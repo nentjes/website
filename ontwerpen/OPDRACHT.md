@@ -47,9 +47,14 @@
 
 ## Assets
 
-- **TRM-platen** IST (rood/oranje, huidig) + SOLL (groen, doel), geanonimiseerd —
-  publiceerbaar.
-- **VVT-architectuurplaat** (voorbeeld, geanonimiseerd).
+De platen staan in de repo onder `public/architectuur/` (zie `public/architectuur/README.md`).
+Pad vanaf de site-root: `/architectuur/<bestand>`.
+
+- **TRM-platen** IST + SOLL, geanonimiseerd, publiceerbaar:
+  `public/architectuur/trm-ist.webp` (rood/oranje, huidig) en
+  `public/architectuur/trm-soll.webp` (groen, doel). Toon ze als reis IST → SOLL.
+- **VVT-architectuurplaat** (voorbeeld, geanonimiseerd):
+  `public/architectuur/architectuurplaat-vvt.webp`.
 - **StepIntoYourDrawing / kindertekening.com** — bestaand promotiemateriaal.
 - **2Route** — bestaande praktische website.
 - **Promovideo** (bestaand).
